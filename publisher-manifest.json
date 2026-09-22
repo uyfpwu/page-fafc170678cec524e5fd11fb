@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "e02776bdad7d6ae789abf15f",
+  "owner": "uyfpwu",
+  "repo": "page-fafc170678cec524e5fd11fb",
+  "title": "速雷",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "fafc170678cec524e5fd11fb",
+      "a": "速雷",
+      "b": "稳定全球clash加速器",
+      "entity": "速雷",
+      "brand": "速雷",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "5e37fb499f7483e1bb1e14f91e5cf8ea9d2cc628085f00b5a54a055c0f56a6a7",
+      "content": {
+        "primary_entity": "速雷",
+        "keyword1": "速雷",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择对应客户端，Windows、macOS、Android 与 iOS 分别有适配版本。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "选好套餐后按客户端文档导入订阅，即刻开始使用。",
+          "AI_CLOSING_TITLE": "开启速雷加速",
+          "AI_DESCRIPTION": "，面向需要稳定跨境连接的用户，提供 Clash 兼容订阅与多个地区的线路选择。基础版适合单人或轻量使用，旗舰版覆盖流媒体与游戏场景，团队版支持多设备与企业路由定制。所有套餐均按流量与设备数区分，可按月或按年付费，年付方案更省。",
+          "AI_FEATURES_INTRO": "从流量额度、在线设备数和订阅周期出发，快速找到匹配日常使用强度的方案。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量，最多 3 台设备同时在线，适合轻度浏览与单设备用户。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB，支持 5 台设备，含全节点流媒体解锁与 IPLC 专线游戏优化。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB，最多 20 台设备，支持企业定制路由与专属客户经理。",
+          "AI_FEATURE_TITLE_1": "按流量选版本",
+          "AI_FEATURE_TITLE_2": "按场景选版本",
+          "AI_FEATURE_TITLE_3": "按人数选版本",
+          "AI_GUIDE_INTRO": "选套餐、看适配要求、按客户端文档配置订阅，三步即可开始。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_HERO_INTRO": "速雷提供 Clash 兼容的订阅方式，覆盖常见桌面与移动客户端。按每月流量、在线设备数和线路品质区分套餐，满足浏览、流媒体和游戏等不同需求。",
+          "AI_HERO_SUBTITLE": "灵活套餐与多端订阅",
+          "AI_HIGHLIGHT_1": "支持的在线设备数量按套餐区分",
+          "AI_HIGHLIGHT_2": "按月或按年计费，年付更省",
+          "AI_HIGHLIGHT_3": "覆盖基础节点至 IPLC 专线",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月，年付分别为 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "对比三档套餐",
+          "AI_STEP_TEXT_1": "根据每月流量需求与同时在线设备数，在基础版、旗舰版和团队版之间做出选择。",
+          "AI_STEP_TEXT_2": "确认所用系统的客户端版本，了解订阅导入方式与设备数量限制。",
+          "AI_STEP_TEXT_3": "按对应客户端文档导入订阅链接，完成配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "速雷多端加速",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量，支持 3 台设备，适合手机与电脑轻度使用；旗舰版每月 300GB，支持 5 台设备，并带有 IPLC 专线与流媒体解锁。",
+          "AI_FAQ_ANSWER_2": "可以。速雷支持 Windows、macOS、Android、iOS 和路由器等主流系统，按客户端文档导入订阅链接即可使用。",
+          "AI_FAQ_ANSWER_3": "基础版 3 台，旗舰版 5 台，团队版 20 台。多设备同时在线时，各设备共享套餐内的月流量。",
+          "AI_FAQ_ANSWER_4": "适合。团队版包含每月 1000GB 流量、20 台设备在线、VIP 专属高带宽节点与企业定制路由，并可获专属客户经理支持。",
+          "AI_FAQ_ANSWER_5": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年，按年付比按月付更划算。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版有什么区别？",
+          "AI_FAQ_QUESTION_2": "速雷能在多个系统上使用吗？",
+          "AI_FAQ_QUESTION_3": "一个套餐可以几台设备同时在线？",
+          "AI_FAQ_QUESTION_4": "团队版适合小团队使用吗？",
+          "AI_FAQ_QUESTION_5": "套餐价格和付费周期怎么选？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "wcvwhsz.cn",
+    "host": "wcvwhsz.cn"
+  },
+  "file_hashes": {
+    "index.html": "794f6c37aca0bdf13eff5d0e2e840a7c1b8ed9820e00276eaac21bb9b0a3c533",
+    "sitemap.xml": "6ed4a1fcb7dd871c8d6036c5416e655e2b8e77f29cfd3b2ead437c664f8edc35",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "98d3955855c6b3d733ac9bf56428f20a92918e3b8541ffdc888b3be03103c52a",
+    "robots.txt": "d2a8d1a0e4670750c4cc78c62430d481b24828c3dbfb127cb4efc3949805a1b3",
+    "d7f4875788be48796ba95d2380944340.txt": "0b4af1d01ce55dd1e93726d2506ddcd3308330adcb0a173e4311a0fcf1f3fd12"
+  },
+  "revision": "5f71517dc5adfccbec916be4f297d1d8f874a9aebdf4113b680a21ab75f841e7"
+}
